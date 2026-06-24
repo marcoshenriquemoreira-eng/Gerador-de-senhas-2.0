@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NEXUS • Gerador de Senhas</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1>NEXUS<span class="glow">PASS</span></h1>
+      <p class="subtitle">GERADOR QUANTUM DE SEGURANÇA</p>
+    </div>
+
+    <div class="password-display">
+      <div id="password" class="password">Gerando...</div>
+      <button id="copyBtn" class="copy-btn">COPIAR</button>
+    </div>
+
+    <div class="strength-meter">
+      <div class="strength-bar" id="strengthBar"></div>
+      <span id="strengthText" class="strength-text">FORÇA: ---</span>
+    </div>
+
+    <div class="controls">
+      <div class="length-control">
+        <label>COMPRIMENTO: <span id="lengthValue">16</span></label>
+        <input type="range" id="lengthSlider" min="4" max="32" value="16">
+      </div>
+
+      <div class="options">
+        <label class="option">
+          <input type="checkbox" id="upper" checked>
+          <span>MAIÚSCULAS <span class="char-example">ABC</span></span>
+        </label>
+        <label class="option">
+          <input type="checkbox" id="lower" checked>
+          <span>MINÚSCULAS <span class="char-example">abc</span></span>
+        </label>
+        <label class="option">
+          <input type="checkbox" id="numbers" checked>
+          <span>NÚMEROS <span class="char-example">123</span></span>
+        </label>
+        <label class="option">
+          <input type="checkbox" id="symbols" checked>
+          <span>SÍMBOLOS <span class="char-example">@#$</span></span>
+        </label>
+      </div>
+
+      <button id="generateBtn" class="generate-btn">
+        <span class="scanline"></span>
+        GERAR SENHA QUANTUM
+      </button>
+    </div>
+
+    <!-- Histórico -->
+    <div class="history">
+      <h3>HISTÓRICO DE SENHAS</h3>
+      <div id="historyList" class="history-list"></div>
+    </div>
+
+    <footer class="footer">
+      <p>Interface Futurista v2.0 • NEXUS SECURITY</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
